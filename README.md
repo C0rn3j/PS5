@@ -23,7 +23,7 @@ Drop in payload manager and add this repo to it(see below), then from payload ma
   * kstuff-lite - let's you fake license checks (?) - add to autoloader as first
   * ShadowMountPlus - lets you mount apps from USB or internal storage - add to autoloader as second
     * SMP sometimes breaks scanning new files (presumably because it finds a partial one and doesn't rescan the full one later?) - restarting it in Payload Manager fixes it
-  * PKG Manager - hosts a web server you can stream .pkg files to over network
+  * PKG Manager - hosts a web server you can stream .pkg files to over network - port 8844
   * pegasus-dl - effectively an app store
   * ftpsrv-drakmor - FTP server, manage files
   * klogsrv - let's you read logs over netcat - i.e. `nc 192.168.100.13 3232`
