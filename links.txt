@@ -18,6 +18,7 @@ github:drakmor/ftpsrv
 github:drakmor/nanoDNS
 github:drakmor/ShadowMountPlus
 github:EchoStretch/kstuff
+github:EchoStretch/kstuff-ng
 github:EchoStretch/kstuff-lite
 github:EchoStretch/kstuff-toggle
 github:EchoStretch/ps5-app-dumper
