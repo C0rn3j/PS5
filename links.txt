@@ -6,7 +6,6 @@ github:tsuramatsu1/apr-emu-updater
 github:ps5-payload-dev/jtplay
 github:n0llptr/Playstation-5-Save-Mounter
 github:aydencharles/onionHEN
-github:pegasus-ps5/pegasus-dl
 github:ItsBlurf/PoorDS4
 github:StonedModder/Ghostcontrol-PS5-USB-Controller-Patcher
 github:Michele-M-Media/PIZZA-HEN
@@ -39,6 +38,9 @@ github:ps5-payload-dev/klogsrv
 github:ps5-payload-dev/shsrv
 github:ps5-payload-dev/websrv
 github:seregonwar/zftpd
+
+# Package downloader/store - commented out as it is no longer distributed as a loadable ELF
+#github:pegasus-ps5/pegasus-dl
 
 # A port of PCSX2 to the PS5
 github:Swordpdf/PS5SX2
