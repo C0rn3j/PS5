@@ -51,3 +51,6 @@ github:geodox/ps5-wh-widgets
 
 # Dependency of geodox/ps5-wh-widgets
 github:ghost1372/WelcomeHubActivator
+
+# Convert to/from Folder, exfat, ffpkg, ffpfs, ffpfsc, FPKG (.pkg)
+github:quer3q/ps5-dump-forge
