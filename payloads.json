@@ -13,12 +13,12 @@
   {
     "name": "kstuff",
     "filename": "kstuff.elf",
-    "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
+    "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf",
     "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-    "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
-    "description": "Kstuff-NG 1.04 Beta",
-    "last_update": "2026-12-04",
-    "version": "v1.04",
+    "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf",
+    "description": "Supports Firmware 1.00-13.60",
+    "last_update": "2026-12-16",
+    "version": "v1.05",
     "category": "System & Jailbreak"
   },
   {
