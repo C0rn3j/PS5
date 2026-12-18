@@ -165,17 +165,6 @@
     "category": "Networking & Servers"
   },
   {
-    "name": "garlic-savemgr",
-    "filename": "garlic-savemgr.elf",
-    "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.4/garlic-savemgr.elf",
-    "source": "https://github.com/earthonion/garlic-savemgr/releases",
-    "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.4/garlic-savemgr.elf",
-    "description": "Support save uploads up to 11 GiB and extend browser uploads to one hour. This also includes the folder-encryption fix from v2.0.3.\\n\\nValidation: all 10 Playwright UI tests...",
-    "last_update": "2026-12-04",
-    "version": "v2.0.4",
-    "category": "Networking & Servers"
-  },
-  {
     "name": "klogsrv",
     "filename": "klogsrv-ps4.elf",
     "url": "https://github.com/ps5-payload-dev/klogsrv/releases/download/v0.9/klogsrv-ps4.elf",
@@ -221,13 +210,13 @@
   },
   {
     "name": "ps5upload",
-    "filename": "ps5upload-13.1.39.elf",
-    "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.39/ps5upload-13.1.39.elf",
+    "filename": "ps5upload-13.1.41.elf",
+    "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.41/ps5upload-13.1.41.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.39/ps5upload-13.1.39.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.41/ps5upload-13.1.41.elf",
     "description": "Which file do I download?",
-    "last_update": "2026-12-17",
-    "version": "v13.1.39",
+    "last_update": "2026-12-18",
+    "version": "v13.1.41",
     "category": "Networking & Servers"
   },
   {
@@ -382,6 +371,17 @@
     "description": "Game Compressor 1.0.4",
     "last_update": "2026-08-21",
     "version": "v1.0.4",
+    "category": "Utilities & Tools"
+  },
+  {
+    "name": "garlic-savemgr",
+    "filename": "garlic-savemgr.elf",
+    "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.6/garlic-savemgr.elf",
+    "source": "https://github.com/earthonion/garlic-savemgr/releases",
+    "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.6/garlic-savemgr.elf",
+    "description": "Adds encrypted multi-save ZIP imports. Raw sdimg images are imported individually, while decrypted multi-save archives continue through per-folder PFS creation and geometry...",
+    "last_update": "2026-12-17",
+    "version": "v2.0.6",
     "category": "Utilities & Tools"
   },
   {
