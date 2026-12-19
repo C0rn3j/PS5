@@ -210,13 +210,13 @@
   },
   {
     "name": "ps5upload",
-    "filename": "ps5upload-13.1.41.elf",
-    "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.41/ps5upload-13.1.41.elf",
+    "filename": "ps5upload-13.1.45.elf",
+    "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.45/ps5upload-13.1.45.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.41/ps5upload-13.1.41.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.45/ps5upload-13.1.45.elf",
     "description": "Which file do I download?",
-    "last_update": "2026-12-18",
-    "version": "v13.1.41",
+    "last_update": "2026-12-19",
+    "version": "v13.1.45",
     "category": "Networking & Servers"
   },
   {
@@ -485,13 +485,13 @@
   },
   {
     "name": "ps5-dump-forge",
-    "filename": "ps5-dump-forge-0.6.4-ps5.elf",
-    "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.4/ps5-dump-forge-0.6.4-ps5.elf",
+    "filename": "ps5-dump-forge-0.7.0-ps5.elf",
+    "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.0/ps5-dump-forge-0.7.0-ps5.elf",
     "source": "https://github.com/quer3q/ps5-dump-forge/releases",
-    "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.4/ps5-dump-forge-0.6.4-ps5.elf",
-    "description": "New",
-    "last_update": "2026-12-12",
-    "version": "v0.6.4",
+    "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.0/ps5-dump-forge-0.7.0-ps5.elf",
+    "description": "PS4 dumps, PS5 update patch and in-app updates for PC",
+    "last_update": "2026-12-19",
+    "version": "v0.7.0",
     "category": "Utilities & Tools"
   },
   {
