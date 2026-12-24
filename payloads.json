@@ -210,13 +210,13 @@
   },
   {
     "name": "ps5upload",
-    "filename": "ps5upload-13.1.56.elf",
-    "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/ps5upload-13.1.56.elf",
+    "filename": "ps5upload-14.0.0.elf",
+    "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.0/ps5upload-14.0.0.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/ps5upload-13.1.56.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.0/ps5upload-14.0.0.elf",
     "description": "Which file do I download?",
-    "last_update": "2026-12-23",
-    "version": "v13.1.56",
+    "last_update": "2026-12-24",
+    "version": "v14.0.0",
     "category": "Networking & Servers"
   },
   {
@@ -552,12 +552,12 @@
   {
     "name": "shadowmountplus",
     "filename": "shadowmountplus.elf",
-    "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf",
+    "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/shadowmountplus.elf",
     "source": "https://github.com/drakmor/ShadowMountPlus/releases",
-    "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf",
-    "description": "- Introduced configuration format v2, with separate config.ini and profiles.ini, automatic migration, and runtime reloads.",
-    "last_update": "2026-11-08",
-    "version": "1.7beta12",
+    "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/shadowmountplus.elf",
+    "description": "- Testkit/Devkit detection",
+    "last_update": "2026-12-23",
+    "version": "1.17beta13b",
     "category": "Utilities & Tools"
   },
   {
