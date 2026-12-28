@@ -101,12 +101,12 @@
   {
     "name": "ps5-linux-loader",
     "filename": "ps5-linux-loader.elf",
-    "url": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.5/ps5-linux-loader.elf",
+    "url": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.6/ps5-linux-loader.elf",
     "source": "https://github.com/ps5-linux/ps5-linux-loader/releases",
-    "source_direct": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.5/ps5-linux-loader.elf",
-    "description": "Added 7.0x support",
-    "last_update": "2026-09-05",
-    "version": "v2.5",
+    "source_direct": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.6/ps5-linux-loader.elf",
+    "description": "What's Changed",
+    "last_update": "2026-12-28",
+    "version": "v2.6",
     "category": "Loaders"
   },
   {
@@ -221,13 +221,13 @@
   },
   {
     "name": "ps5upload",
-    "filename": "ps5upload-14.0.10.elf",
-    "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/ps5upload-14.0.10.elf",
+    "filename": "ps5upload-14.0.14.elf",
+    "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/ps5upload-14.0.14.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/ps5upload-14.0.10.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/ps5upload-14.0.14.elf",
     "description": "Which file do I download?",
-    "last_update": "2026-12-26",
-    "version": "v14.0.10",
+    "last_update": "2026-12-28",
+    "version": "v14.0.14",
     "category": "Networking & Servers"
   },
   {
@@ -387,12 +387,12 @@
   {
     "name": "garlic-savemgr",
     "filename": "garlic-savemgr.elf",
-    "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8-sdk-src/garlic-savemgr.elf",
+    "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.12/garlic-savemgr.elf",
     "source": "https://github.com/earthonion/garlic-savemgr/releases",
-    "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8-sdk-src/garlic-savemgr.elf",
-    "description": "garlic-savemgr payload",
-    "last_update": "2026-12-25",
-    "version": "v2.0.8-sdk-src",
+    "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.12/garlic-savemgr.elf",
+    "description": "Rebuilt Garlic SaveMgr from PS5 Payload SDK source at ca939c8, the upstream HEAD at build time.",
+    "last_update": "2026-12-28",
+    "version": "v2.0.12",
     "category": "Utilities & Tools"
   },
   {
@@ -496,24 +496,24 @@
   },
   {
     "name": "ps5-dump-forge",
-    "filename": "ps5-dump-forge-0.7.2-ps5.elf",
-    "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.2/ps5-dump-forge-0.7.2-ps5.elf",
+    "filename": "ps5-dump-forge-0.7.3-ps5.elf",
+    "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.3/ps5-dump-forge-0.7.3-ps5.elf",
     "source": "https://github.com/quer3q/ps5-dump-forge/releases",
-    "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.2/ps5-dump-forge-0.7.2-ps5.elf",
+    "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.3/ps5-dump-forge-0.7.3-ps5.elf",
     "description": "New",
-    "last_update": "2026-12-23",
-    "version": "v0.7.2",
+    "last_update": "2026-12-27",
+    "version": "v0.7.3",
     "category": "Utilities & Tools"
   },
   {
     "name": "ps5debug-NG",
-    "filename": "ps5debug-NG_v1.3.4.elf",
-    "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.4/ps5debug-NG_v1.3.4.elf",
+    "filename": "ps5debug-NG_v1.3.5.elf",
+    "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.5/ps5debug-NG_v1.3.5.elf",
     "source": "https://github.com/OpenSourcereR-dev/ps5debug-NG/releases",
-    "source_direct": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.4/ps5debug-NG_v1.3.4.elf",
+    "source_direct": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.5/ps5debug-NG_v1.3.5.elf",
     "description": "If you use ps5debug-NG, please star ⭐ the repo. It's free of charge and only takes a moment. :)",
-    "last_update": "2026-12-25",
-    "version": "1.3.4",
+    "last_update": "2026-12-27",
+    "version": "1.3.5",
     "category": "Utilities & Tools"
   },
   {
