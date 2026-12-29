@@ -20,27 +20,27 @@ The jailbreak, when it succeeds, opens a privileged ELF loader on port 9021 whic
 
 
 Drop in payload manager and add this repo to it(see below), then from payload manager install:
-  * kstuff-lite - let's you fake license checks (?) - add to autoloader as first
-  * ShadowMountPlus - lets you mount apps from USB or internal storage - add to autoloader as second
-    * SMP sometimes breaks scanning new files (presumably because it finds a partial one and doesn't rescan the full one later?) - restarting it in Payload Manager fixes it
+  * kstuff-ng - let's you fake license checks and use FPKG .pkg files - add to autoloader as the first entry
+  * ShadowMountPlus - lets you mount apps from USB or internal storage - add to autoloader as the second entry if you need it
+    * SMP sometimes breaks on scanning new files (presumably because it finds a partial one and doesn't rescan the full one later?) - restarting it in Payload Manager fixes it
   * PKG Manager - hosts a web server you can stream .pkg files to over network - port 8844
   * pegasus-dl - effectively an app store
   * ftpsrv-drakmor - FTP server, manage files
-  * klogsrv - let's you read logs over netcat - i.e. `nc 192.168.100.13 3232`
-  * WebKit Autoloader Installer - offline way to fancy jailbreak but it seems even less stable than the normal User Guide way
-  * PS5SX2 - PS2 emulator, its Helper ELF needs to be autoloaded for it to work, Installer ELF for updates and initial install
+  * klogsrv - lets you read logs over netcat - i.e. `nc 192.168.100.13 3232`
+  * WebKit Autoloader Installer - offline way to fancy-jailbreak, but it seems even less stable than the normal User Guide way
+  * PS5SX2 - PS2 emulator, its Helper ELF needs to be autoloaded for it to work, run Installer ELF for updates and initial install
   * garlic-savemgr - Lets you backup and restore game saves
 
 # Game formats
 
 * Folder - just a directory with eboot.bin and other needed app files - seems to work poorly for some apps, for example it breaks audio for PS5 version of Crash Bandicoot 4 (except the videos)
 * ExFAT - .exfat suffixed file that's an exfat file - `mkexfat.sh` in this repo can create them from the Folder format - not compressed (?)
-* FPKG - .pkg fancy compressed package in the console's native format - should be best for file size, performance and compatibility - unsupported on 13.60 at the time of writing, can be extracted to Folder format via https://github.com/thanhsondev/PSVIETHOA-FPKG-Builder - which seems heavily vibe coded but works nicely
+* FPKG - .pkg fancy compressed package in the console's native format - should be best for file size, performance and compatibility - can be extracted to Folder format via https://github.com/thanhsondev/PSVIETHOA-FPKG-Builder if needed (i.e. when FPKG isn't supported on your FW) - which seems heavily vibe coded but works nicely
 * FFPKG - TODO
 
 # Project aggregator
 
-This project tries to aggregate all the interesting PS5 projects that you may want to check out -  https://pedrohti.github.io/PS5LinkCentalizer/
+This project tries to aggregate all the interesting PS5 projects that you may want to check out - https://pedrohti.github.io/PS5LinkCentalizer/
 
 # Patches for games
 
@@ -54,7 +54,7 @@ This means you won't suffer any restrictions on what you want to do by the SONY 
 
 To do that, you cannot use the internal storage, you have to use an internal M.2 slot or an external drive over USB.
 
-The tooling is WIP, but it should hopefully be shortly available for firmware version 13.60 and under.
+TODO: Add instructions
 
 # Custom payload repository
 
